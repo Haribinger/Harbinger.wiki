@@ -22,7 +22,6 @@
 | 1 | [CodeQL Analysis](./Security/CodeQL) | ✅ Active | Advanced security scanning for Go/TS |
 | 2 | [Secret Scanning](./Security/Secret-Scanning) | ✅ Active | Prevents credential leaks |
 | 3 | [Dependency Review](./Security/Dependency-Review) | ✅ Active | Checks PR dependencies |
-| 4 | [OSV Scanner](./Security/OSV-Scanner) | ✅ Active | Open source vuln scanning |
 | 5 | [Trivy Scanner](./Security/Trivy) | ✅ Active | Container/FS vulnerability scan |
 | 6 | [GolangCI-Lint](./Security/GolangCI-Lint) | ✅ Active | Go code quality |
 | 7 | [ESLint](./Security/ESLint) | ✅ Active | TS/JS code quality |
